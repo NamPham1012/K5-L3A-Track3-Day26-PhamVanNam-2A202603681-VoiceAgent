@@ -57,6 +57,12 @@ def test_openai_compatible_base_url(base_env):
     assert "localhost:11434" in str(llm._client.base_url)
 
 
+def test_openai_stt_uses_optional_context(base_env):
+    cfg = load_config({**base_env, "STT_PROMPT": "Vietnamese technology conversation"})
+    assert build_stt(cfg)._settings.prompt == "Vietnamese technology conversation"
+    assert build_stt(load_config(base_env))._settings.prompt is None
+
+
 def test_tool_registers_on_llm(base_env):
     from voice_agent.knowledge import KnowledgeBase
 

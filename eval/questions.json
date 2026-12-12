@@ -7,6 +7,15 @@
   {"question": "do tre cua voice agent", "expect": "Độ trễ latency trong voice agent là gì?"},
   {"question": "cách giảm độ trễ cho bot", "expect": "Làm sao để giảm độ trễ?"},
   {"question": "ngắt lời bot khi nó đang nói", "expect": "Barge-in hay ngắt lời là gì?"},
+  {"question": "knowledge base tối thiểu bao nhiêu mục", "expect": "Tài liệu knowledge base cần bao nhiêu mục?"},
+  {"question": "bộ đánh giá tối thiểu mấy câu", "expect": "Bộ đánh giá cần bao nhiêu câu hỏi?"},
+  {"question": "retrieval accuracy yêu cầu ngưỡng nào", "expect": "Ngưỡng retrieval accuracy là bao nhiêu?"},
+  {"question": "tuning phải thử mấy cấu hình", "expect": "Tuning cần thử bao nhiêu cấu hình?"},
+  {"question": "video demo cần những tình huống gì", "expect": "Video demo cần thể hiện những tình huống nào?"},
+  {"question": "video demo chia sẻ qua đâu", "expect": "Video demo được lưu và chia sẻ ở đâu?"},
+  {"question": "mỗi người nộp bài trên lms ra sao", "expect": "Nộp bài lab lên LMS như thế nào?"},
+  {"question": "transcript phiên hội thoại ở đâu", "expect": "Transcript hội thoại lưu ở đâu?"},
   {"question": "giá vàng hôm nay bao nhiêu", "expect": null},
-  {"question": "thời tiết Hà Nội ngày mai", "expect": null}
+  {"question": "thời tiết Hà Nội ngày mai", "expect": null},
+  {"question": "công thức nấu phở bò", "expect": null}
 ]

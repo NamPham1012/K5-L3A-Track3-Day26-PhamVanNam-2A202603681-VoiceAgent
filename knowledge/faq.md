@@ -1,7 +1,7 @@
 # Knowledge base mẫu — Voice Agent cơ bản
 
 Mỗi mục bắt đầu bằng "## Câu hỏi". Phần bên dưới là câu trả lời mà agent được phép dùng.
-Học viên thay file này bằng tài liệu của domain mình chọn (tối thiểu 15 mục).
+Domain: hướng dẫn lab Voice Agent, dựa trên README.md và CHECKPOINTS.md của repository này.
 
 ## Voice agent là gì?
 Voice agent là hệ thống trò chuyện bằng giọng nói: nghe người dùng nói, hiểu ý định, có thể gọi công cụ để lấy thông tin, rồi trả lời lại bằng giọng nói theo thời gian thực.
@@ -32,3 +32,27 @@ Function calling cho phép LLM gọi công cụ như tra cứu tài liệu, ki�
 
 ## Pipecat là gì?
 Pipecat là framework mã nguồn mở bằng Python để xây dựng voice agent thời gian thực. Pipecat ghép các thành phần như transport, STT, LLM, TTS thành một pipeline và hỗ trợ nhiều nhà cung cấp dịch vụ khác nhau.
+
+## Tài liệu knowledge base cần bao nhiêu mục?
+Checkpoint 2 yêu cầu tối thiểu 15 mục trong knowledge/faq.md, mỗi mục dùng heading câu hỏi và phần trả lời.
+
+## Bộ đánh giá cần bao nhiêu câu hỏi?
+Checkpoint 3 yêu cầu ít nhất 15 câu, trong đó ít nhất 3 câu ngoài phạm vi có expect là null.
+
+## Ngưỡng retrieval accuracy là bao nhiêu?
+Lệnh voice-agent eval cần đạt ít nhất 80 phần trăm retrieval accuracy trên bộ đánh giá.
+
+## Tuning cần thử bao nhiêu cấu hình?
+Checkpoint 4 yêu cầu thử ít nhất 3 cấu hình, mỗi cấu hình hỏi cùng ít nhất 5 câu và ghi số liệu thực tế.
+
+## Video demo cần thể hiện những tình huống nào?
+Video dài 1 đến 2 phút, có một câu trả lời đúng, một câu ngoài phạm vi bị từ chối và một lần người dùng ngắt lời bot.
+
+## Video demo được lưu và chia sẻ ở đâu?
+Tải video lên Google Drive, cho phép bất kỳ ai có liên kết xem và đặt liên kết trong report/README.md.
+
+## Nộp bài lab lên LMS như thế nào?
+Mỗi cá nhân tự nộp link repository lên LMS, kể cả khi làm nhóm; thành viên cùng nhóm nộp chung một link.
+
+## Transcript hội thoại lưu ở đâu?
+Mỗi phiên ghi transcript JSONL trong thư mục logs; bài nộp chỉ đưa trích đoạn vào tài liệu đánh giá.

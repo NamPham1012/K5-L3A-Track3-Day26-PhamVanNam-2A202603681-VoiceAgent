@@ -40,3 +40,17 @@ def test_cli_output_survives_non_utf8_console(tmp_path):
     )
     assert b"UnicodeEncodeError" not in proc.stderr, proc.stderr.decode("utf-8", "replace")
     assert proc.returncode == 0
+
+
+def test_run_forces_utf8_for_pipecat_subprocess(monkeypatch, base_env):
+    from argparse import Namespace
+
+    from voice_agent import cli
+    from voice_agent.config import load_config
+
+    captured = {}
+    monkeypatch.setattr(cli, "load_config", lambda: load_config(base_env))
+    monkeypatch.setattr(cli.subprocess, "call", lambda cmd, env: captured.update(env) or 0)
+    monkeypatch.setenv("PYTHONIOENCODING", "cp1252")
+    assert cli.cmd_run(Namespace(host="localhost", port=7860)) == 0
+    assert captured["PYTHONIOENCODING"] == "utf-8"
